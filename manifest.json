@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "tldraw 像素橡皮擦",
+  "description": "局部擦除 tldraw 手绘、荧光笔和线段。Shift+E 切换，Ctrl+Z 撤销。",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tldraw.com/*",
+        "https://tldraw.com/*"
+      ],
+      "js": [
+        "tldraw-pixel-eraser.user.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}
